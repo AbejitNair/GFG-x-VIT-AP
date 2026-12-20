@@ -1,0 +1,21 @@
+.orbit__svg {
+  width: min(100%, 460px);
+  height: auto;
+  overflow: visible;
+}
+.orbit__ring--a {
+  transform-origin: 200px 200px;
+  animation: orbitSpin 26s linear infinite;
+}
+.orbit__ring--b {
+  transform-origin: 200px 200px;
+  animation: orbitSpin 34s linear infinite reverse;
+}
+.orbit__ring--c {
+  transform-origin: 200px 200px;
+  animation: orbitSpin 44s linear infinite;
+}@keyframes orbitSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
