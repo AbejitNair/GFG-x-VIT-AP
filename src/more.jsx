@@ -47,8 +47,7 @@ const SECTIONS = [
   ["news", "Announcements", [["Sample", "Winter recruitment", "Date to be announced."], ["Now on this site", "Advent challenge", "A new door each day until 25 December.", "#advent", "Open calendar"]]],
   ["gallery", "Gallery and showcase", [["Placeholder", "💻 Workshops", "Add real photos."], ["Placeholder", "🏆 Student projects", "Add member work."], ["Placeholder", "🎄 Festive events", "Add real photos."]]],
   ["sponsors", "Sponsors and partners", [["Placeholder", "Your organisation", "Partner details go here."]]],
-  ["contact", "Contact", [["Code", "GitHub", "Our projects and repositories.", "https://github.com/GFGVITAP", "Open GitHub"], ["Updates", "LinkedIn", "Chapter news and posts.", "https://www.linkedin.com/company/geeks-for-geeks-vitap/", "Open LinkedIn"]]]
-];
+  ["contact", "Contact", [["Code", "GitHub", "Our projects and repositories.", "https://github.com/GFGVITAP", "Open GitHub"], ["Updates", "LinkedIn", "Chapter news and posts.", "https://www.linkedin.com/company/geeks-for-geeks-vitap/", "Open LinkedIn"], ["Photos", "Instagram", "Event photos and behind-the-scenes moments.", "https://www.instagram.com/geeksforgeeks_vitap/", "Open Instagram"]]]];
 export function More({ ids }) {
   return <>
     {SECTIONS.filter(([id]) => !ids || ids.includes(id)).map(([id, title, items]) => <section key={id} id={id} className="extra section-pad"><div className="section-container"><h2>{title}</h2><div className="cards">
